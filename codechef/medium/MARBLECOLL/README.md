@@ -56,28 +56,31 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T16:04:16.806Z  
+**Submitted:** 2026-12-09T16:05:35.061Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
 using namespace std;
 
 int main() {
-
     int t;
-    cin>>t;
+    cin >> t;
     while (t--) {
         int n;
         cin >> n;
-        long long sum_all = 0, cheapest = LLONG_MAX;
+        vector<long long> a(n);
+        long long mn = LLONG_MAX;
         for (int i = 0; i < n; i++) {
-            long long cost;
-            cin >> cost;
-            sum_all += cost;
-            if (cost < cheapest) cheapest = cost;
+            cin >> a[i];
+            mn = min(mn, a[i]);
         }
-        long long via_trades = cheapest * (2LL * n - 1);
-        cout << min(sum_all, via_trades) << endl;
+        long long ans = 2LL * n * mn;
+        for (int i = 0; i < n; i++) {
+            if (a[i] < 2LL * mn) {
+                ans += a[i] - 2LL * mn;
+            }
+        }
+        cout << ans << endl;
     }
 
     return 0;
