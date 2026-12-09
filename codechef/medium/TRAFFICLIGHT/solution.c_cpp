@@ -1,0 +1,14 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    int G, R, T;
+    cin>>G>>R>>T;
+    int pos=T%(G+R);
+    if (pos<G) {
+        cout<<"GREEN"<<endl;
+    } else {
+        cout<<"RED"<<endl;
+    }
+    return 0;
+}
