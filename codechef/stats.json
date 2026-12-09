@@ -217,6 +217,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "TRAFFICLIGHT - TRAFFICLIGHT": {
+        "category": "star1",
+        "date": "2026-12-09T15:55:29.003Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "TYPWRL - TYPWRL": {
         "category": "star1",
         "date": "2026-10-07T15:32:02.129Z",
@@ -235,18 +244,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "TRAFFICLIGHT - TRAFFICLIGHT": {
+      "MUSEUMTICKET - MUSEUMTICKET": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-09T15:55:29.003Z"
+        "date": "2026-12-09T15:56:38.746Z"
       }
     },
-    "solved": 27,
-    "star1": 27,
+    "solved": 28,
+    "star1": 28,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
