@@ -37,6 +37,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "DBLDROP - DBLDROP": {
+        "category": "star1",
+        "date": "2026-11-25T16:19:21.316Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "ECHOECHO - ECHOECHO": {
         "category": "star1",
         "date": "2026-09-23T14:47:52.660Z",
@@ -58,6 +67,15 @@
       "EVENODDS - EVENODDS": {
         "category": "star1",
         "date": "2026-11-04T15:27:35.374Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
+      "EXACTKMOVES - EXACTKMOVES": {
+        "category": "star1",
+        "date": "2026-11-25T16:13:15.835Z",
         "difficulty": "Beginner",
         "displayText": "Beginner",
         "rating": null,
@@ -217,18 +235,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "EXACTKMOVES - EXACTKMOVES": {
+      "TRAFFICLIGHT - TRAFFICLIGHT": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-11-25T16:13:15.835Z"
+        "date": "2026-12-09T15:55:29.003Z"
       }
     },
-    "solved": 25,
-    "star1": 25,
+    "solved": 27,
+    "star1": 27,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
